@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LCM Tower Builder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🧱 Build the LEGO Tower – LCM Game</h1>
+      <p class="subtitle">
+        See multiples grow and watch where the towers meet — that's the LCM!
+      </p>
+
+      <div class="input-section">
+        <label>First number:</label>
+        <input id="num1" type="number" min="1" placeholder="e.g. 3" />
+        <label>Second number:</label>
+        <input id="num2" type="number" min="1" placeholder="e.g. 4" />
+        <button id="buildBtn">Build Towers</button>
+        <button id="hintBtn" title="Show quick info">ℹ️</button>
+      </div>
+
+      <div class="tower-area" aria-live="polite">
+        <div class="tower-box">
+          <div class="tower-label">Tower A</div>
+          <div
+            class="tower"
+            id="tower1"
+            aria-label="Tower for first number"
+          ></div>
+        </div>
+
+        <div class="tower-box">
+          <div class="tower-label">Tower B</div>
+          <div
+            class="tower"
+            id="tower2"
+            aria-label="Tower for second number"
+          ></div>
+        </div>
+      </div>
+
+      <p id="result" aria-live="assertive"></p>
+      <button id="resetBtn" style="display: none">Play Again 🔁</button>
+      <p class="note">
+        Tip: HCF is the largest common factor. LCM is the smallest common
+        multiple.
+      </p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
